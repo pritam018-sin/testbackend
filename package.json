@@ -1,0 +1,19 @@
+{
+  "name": "firstbackend",
+  "version": "1.0.0",
+  "description": "a basic app to learn",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "node",
+    "chai"
+  ],
+  "author": "Pritam Singh",
+  "license": "ISC",
+  "dependencies": {
+    "@dotenvx/dotenvx": "^1.48.4",
+    "express": "^5.1.0"
+  }
+}
